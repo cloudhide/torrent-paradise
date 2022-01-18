@@ -6,6 +6,8 @@ import sys
 import io
 import json
 
+import utils.transport
+import utils.session
 def count_torrents_in_index(inxpath, blocksize):
     files = os.listdir(os.path.dirname(inxpath))
 
